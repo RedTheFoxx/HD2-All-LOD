@@ -1,0 +1,6 @@
+/scripts/
+*.exe
+*.dll
+*.zip
+*.log
+*.lib
